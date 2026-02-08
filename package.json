@@ -1,11 +1,10 @@
 {
-  "name": "erpnext-server",
+  "name": "@iflow-mcp/rakeshgangwar-erpnext-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "erpnext-server": "./build/index.js"
+    "iflow-mcp-rakeshgangwar-erpnext-server": "./build/index.js"
   },
   "files": [
     "build"
